@@ -1,0 +1,4 @@
+sku,units_demanded,units_supplied_immediately,excluded_units_demanded,replenishment_cycles,cycles_without_stockout,excluded_cycles,reported_unit_fill_rate,reported_cycle_service_level
+A-100,1000,940,0,40,38,0,0.94,0.95
+B-200,800,760,200,25,24,5,0.95,0.96
+C-300,1000,990,0,40,32,0,0.99,0.99
