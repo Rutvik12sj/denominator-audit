@@ -34,11 +34,15 @@ analytics.
 
 ## Install
 
+Clone the repository, then install from the clone:
+
 ```bash
-pip install denominator-audit
+git clone https://github.com/Rutvik12sj/denominator-audit.git
+cd denominator-audit
+pip install .
 ```
 
-Or run it from a clone without installing:
+Or run it from the clone without installing:
 
 ```bash
 PYTHONPATH=src python3 -m denominator_audit.cli audit examples/sample.csv
